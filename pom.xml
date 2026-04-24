@@ -64,7 +64,7 @@
     <nukleus.kafka.spec.version>0.172</nukleus.kafka.spec.version>
     <reaktor.version>0.166</reaktor.version>
 
-    <kafka.clients.version>1.0.0</kafka.clients.version>
+    <kafka.clients.version>3.9.2</kafka.clients.version>
   </properties>
 
   <dependencies>
